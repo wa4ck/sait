@@ -1,0 +1,22 @@
+/* header.css */
+.site-header{
+  background:var(--header-bg);
+  color:#fff;backdrop-filter:blur(4px);box-shadow:0 6px 30px var(--header-shadow);transition:background 0.3s ease, box-shadow 0.3s ease
+}
+.header-inner{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:16px 20px;
+  gap:12px;
+}
+.logo{font-size:1.2rem;margin:0;font-weight:800;letter-spacing:0.4px;text-shadow:0 8px 28px rgba(0,0,0,0.6)}
+.nav{display:flex;gap:14px}
+.nav a{color:#e6eef8;text-decoration:none;padding:8px 12px;border-radius:8px;font-weight:600}
+.nav a:hover{background:linear-gradient(90deg,var(--brand-2),var(--brand-1));transform:translateY(-2px);color:#fff}
+.theme-btn{background:transparent;border:none;font-size:1.2rem;cursor:pointer;padding:8px}
+.theme-btn:hover{transform:scale(1.15)}
+
+@media(max-width:700px){
+  .header-inner{flex-direction:column;gap:10px}
+}

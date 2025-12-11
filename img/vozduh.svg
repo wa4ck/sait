@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="600" viewBox="0 0 900 600">
+  <defs>
+    <linearGradient id="sky" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="#a0e9ff"/>
+      <stop offset="100%" stop-color="#dff6ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#sky)"/>
+  <g transform="translate(80,140)">
+    <rect x="40" y="40" width="740" height="160" rx="32" fill="#fff" opacity="0.6"/>
+    <text x="80" y="120" font-family="Poppins, sans-serif" font-size="28" fill="#2b6ea3">Лада Vozduh</text>
+    <text x="80" y="160" font-family="Poppins, sans-serif" font-size="16" fill="#225e83">Лёгкая, воздушная и экологична по настроению.</text>
+  </g>
+</svg>
