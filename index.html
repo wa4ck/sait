@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Лада — саркастический музей</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/header.css">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/slider.css">
+  <link rel="stylesheet" href="css/footer.css">
+  </head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="logo">Lada™ — Почти автомобиль</h1>
+      <nav class="nav">
+        <a href="index.html">Главная</a>
+        <a href="granta.html">Granta</a>
+        <a href="vesta.html">Vesta</a>
+        <a href="iskra.html">Iskra</a>
+        <a href="game.html">Играть</a>
+      </nav>
+      <button id="theme-toggle" class="theme-btn" aria-label="Toggle theme">☀️</button>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <section class="hero">
+      <h2 class="slogan">Лада — автомобиль, который меняет твою жизнь в лучшую сторону (или хотя бы едет).</h2>
+      <div class="api-block" id="api-block">
+        <h3>Новости Автоваза 🚗</h3>
+        <div id="news-container">Загрузка новостей...</div>
+      </div>
+    </section>
+
+    <section class="slider-section">
+      <h3>Колесо-слайдер реальных моделей Лады</h3>
+      <div id="slider" class="slider">
+        <div class="slides">
+          <!-- Granta: single slide -->
+          <div class="slide" data-href="granta.html">
+            <a class="slide-link" href="granta.html">
+              <img src="img/granta.jpg" alt="Granta">
+              <div class="caption"><strong>Lada Granta</strong>
+                <p>Надёжная машина для людей, которые просто хотят ездить, не задумываясь.</p>
+              </div>
+            </a>
+          </div>
+
+          <!-- Vesta: single slide -->
+          <div class="slide" data-href="vesta.html">
+            <a class="slide-link" href="vesta.html">
+              <img src="img/vesta.jpg" alt="Vesta">
+              <div class="caption"><strong>Lada Vesta</strong>
+                <p>Уютная и просторная — всё что нужно для семейных путешествий и городских дорог.</p>
+              </div>
+            </a>
+          </div>
+
+          <!-- Iskra: single slide -->
+          <div class="slide" data-href="iskra.html">
+            <a class="slide-link" href="iskra.html">
+              <img src="img/iskra.jpg" alt="Iskra">
+              <div class="caption"><strong>Lada Iskra</strong>
+                <p>Современная и стильная — доказательство того, что прогресс не знает границ.</p>
+              </div>
+            </a>
+          </div>
+        </div>
+        <button class="nav-left" aria-label="Prev">◀</button>
+        <button class="nav-right" aria-label="Next">▶</button>
+      </div>
+    </section>
+
+    <section class="extras">
+      <div class="excuse-box">
+        <h4>Генератор лада-отмазок</h4>
+        <div id="excuse">Нажмите, чтобы сгенерировать оправдание</div>
+        <button id="gen-excuse">Сгенерировать</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© Саркастический музей Лада</div>
+      <div>Пасхалка: <button id="easter">Завести Жигули</button></div>
+    </div>
+  </footer>
+
+  <script src="js/theme.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/slider.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
